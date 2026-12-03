@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.data/
+.venv/
+__pycache__/
+*.pyc
+*.session*
+*.sqlite3*
+*.lock
+*.log
+/autostart-launcher.exe
